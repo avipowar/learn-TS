@@ -1,9 +1,21 @@
-- npx → runs a package without installing it globally
-- tsc → TypeScript Compiler
-- It compiles TypeScript (.ts) code into JavaScript (.js) 
+# bun-react-template
 
-- ni file name => create new file
+To install dependencies:
 
-# --ignoreConfig
-Meaning:
-Ignore tsconfig.json settings
+```bash
+bun install
+```
+
+To start a development server:
+
+```bash
+bun dev
+```
+
+To run for production:
+
+```bash
+bun start
+```
+
+This project was created using `bun init` in bun v1.3.14. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
